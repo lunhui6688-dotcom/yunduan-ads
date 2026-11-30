@@ -1,37 +1,21 @@
 {
+  "version": 2,
   "items": [
     {
-      "audience": "all",
-      "enabled": true,
+      "text": "远程更新测试：这条公告是刚在远程配置里改的",
       "image": "",
-      "kind": "house",
-      "link": "https://lunhui6688-dotcom.github.io/yunduan-ads/agent.html",
-      "text": "代理招募中：老客户专享代理政策，预存拿货、差价自留，点开看代理政策说明"
-    },
-    {
-      "audience": "all",
-      "enabled": true,
-      "image": "",
-      "kind": "house",
-      "link": "https://lunhui6688-dotcom.github.io/yunduan-ads/products.html",
-      "text": "客户采集助手：抖音/小红书/快手/B站评论区客户采集，采到的客户直接入库管理"
-    },
-    {
-      "audience": "all",
-      "enabled": true,
-      "image": "",
-      "kind": "house",
-      "link": "https://lunhui6688-dotcom.github.io/yunduan-ads/products.html",
-      "text": "云端闲鱼监控助手：闲鱼新品上架秒监控、半自动秒拍，天卡 6.6 元起"
-    },
-    {
-      "audience": "all",
-      "enabled": false,
-      "image": "",
-      "kind": "notice",
       "link": "",
-      "text": ""
+      "kind": "notice",
+      "audience": "all",
+      "enabled": true
+    },
+    {
+      "text": "第三方示例广告（只有未付费用户能看到这条）",
+      "image": "",
+      "link": "",
+      "kind": "third",
+      "audience": "all",
+      "enabled": true
     }
-  ],
-  "version": 1
+  ]
 }
